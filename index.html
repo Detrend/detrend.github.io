@@ -3,21 +3,30 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Detrend's blog</title>
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background-color: #121212;
-      color: #e0e0e0;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <title>Detrend's game programming blog</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Detrend's blog</h1>
+  <header class="site-header">
+    <p class="site-title"><a href="index.html">// DETREND'S GAME PROGRAMMING BLOG</a></p>
+  </header>
+  <main>
+    <h2 class="section-heading">ARTICLES</h2>
+    <ul class="article-list">
+      <li><time datetime="2026-11-28">2026-11-28</time><a href="articles/fixed-timestep-game-loops.html">Fixed timestep game loops</a></li>
+      <li><time datetime="2026-11-14">2026-11-14</time><a href="articles/tiny-entity-component-system.html">Writing a tiny entity component system</a></li>
+      <li><time datetime="2026-10-30">2026-10-30</time><a href="articles/spatial-hashing-collisions.html">Spatial hashing for collision detection</a></li>
+      <li><time datetime="2026-10-12">2026-10-12</time><a href="articles/smooth-camera-follow.html">Smooth camera follow with damped springs</a></li>
+      <li><time datetime="2026-09-25">2026-09-25</time><a href="articles/sprite-batching-from-scratch.html">Sprite batching from scratch</a></li>
+      <li><time datetime="2026-09-08">2026-09-08</time><a href="articles/deterministic-random-numbers.html">Deterministic random numbers for replays</a></li>
+      <li><time datetime="2026-08-21">2026-08-21</time><a href="articles/astar-pathfinding-on-a-grid.html">A* pathfinding on a grid</a></li>
+      <li><time datetime="2026-08-03">2026-08-03</time><a href="articles/input-buffering.html">Input buffering in action games</a></li>
+      <li><time datetime="2026-07-17">2026-07-17</time><a href="articles/tweening-and-easing.html">Tweening and easing functions</a></li>
+      <li><time datetime="2026-07-01">2026-07-01</time><a href="articles/hot-reloading-assets.html">Hot-reloading assets during development</a></li>
+    </ul>
+  </main>
 </body>
 </html>
